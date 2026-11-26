@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/rmr-technology-solutions-logo.png" alt="RMR Technology Solutions" width="720" />
+<img src="../assets/rmr-technology-solutions-logo.png" alt="RMR Technology Solutions" width="720" />
 
 # Engineering ideas into solutions.
 
